@@ -179,3 +179,5 @@ Cryptography is hard. This project aims to demonstrate correct *application* of 
 Built as a high-signal portfolio project demonstrating advanced secure systems engineering skills.
 
 If you are a hiring manager or security engineer reviewing this: the most interesting parts are the threat model, the hybrid PQC design, the deniability architecture, and the explicit handling of sensitive memory.
+
+Contact the author at eliasadam12@outlook.com
